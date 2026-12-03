@@ -1,0 +1,6 @@
+region,patients,n_discontinued,rate
+Midwest,1383,934,67.5
+South,1247,753,60.4
+Other/Unknown,60,35,58.3
+Northeast,232,134,57.8
+West,502,279,55.6

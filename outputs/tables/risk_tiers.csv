@@ -1,0 +1,4 @@
+risk_tier,patients,n_discontinued,discontinuation_rate,pct_of_patients,pct_of_dropoffs
+Low,1712,700,40.9,50.0,32.8
+Medium,856,679,79.3,25.0,31.8
+High,856,756,88.3,25.0,35.4

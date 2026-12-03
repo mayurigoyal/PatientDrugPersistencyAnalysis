@@ -1,0 +1,19 @@
+{
+  "predictors": [
+    "gender",
+    "race",
+    "region",
+    "age_bucket",
+    "ntm_speciality_bucket",
+    "dexa_freq_during_rx",
+    "gluco_record_during_rx",
+    "frag_frac_during_rx",
+    "risk_segment_during_rx",
+    "tscore_bucket_during_rx",
+    "injectable_experience_during_rx",
+    "idn_indicator",
+    "count_of_risks"
+  ],
+  "auc": 0.7970608746830493,
+  "threshold": 0.5
+}
